@@ -45,6 +45,17 @@ export function QuestDialog({ project, open, style, onClose }) {
             </span>
           ))}
         </div>
+
+        {project.url && (
+          <a
+            href={project.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="quest-dialog-link"
+          >
+            ▶ LIVE SITE
+          </a>
+        )}
       </div>
     </div>
   );

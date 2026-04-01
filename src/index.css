@@ -543,6 +543,22 @@ section {
   padding: 3px 7px;
 }
 
+.quest-dialog-link {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 5px 12px;
+  background: var(--sky);
+  border: 1px solid var(--coral);
+  color: #fff;
+  font-size: 7px;
+  text-decoration: none;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+.quest-dialog-link:hover {
+  background: var(--coral);
+}
+
 /* PIXEL CHARACTER (SCENE/REUSE) */
 .px-char {
   position: relative;
