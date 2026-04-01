@@ -15,6 +15,13 @@ export const skillGroups = [
       { icon: "☕", label: "JAVA" },
       { icon: "🍃", label: "SPRING BOOT" },
       { icon: "🐍", label: "PYTHON" },
+      { icon: "⚡", label: "FASTAPI" },
+      { icon: "🟢", label: "NODE.JS" },
+      { icon: "🗄", label: "POSTGRESQL" },
+      { icon: "🍃", label: "MONGODB" },
+      { icon: "🔴", label: "REDIS" },
+      { icon: "🔌", label: "REST API" },
+      { icon: "📡", label: "GRAPHQL" },
     ],
   },
   {
@@ -35,9 +42,18 @@ export const skillGroups = [
 ];
 
 export const skillNotes = [
-  "THESE SKILLS ARE CONSTANTLY BEING UPGRADED",
+  "EVERY SKILL LISTED HERE WAS EARNED",
+  "THROUGH REAL PROJECTS AND BATTLES.",
   "",
-  "CHARACTER SKILLS INCREASE AT HIGH LEVELS",
+  "THIS CHARACTER BELIEVES THAT",
+  "LEARNING NEVER TRULY ENDS —",
+  "EACH PROJECT UNLOCKS A NEW",
+  "SKILL BRANCH TO EXPLORE.",
   "",
-  "TIP: INCREASE SKILLS WITH CONSTANT LEARNING",
+  "CURRENTLY LEVELING UP IN",
+  "CLOUD ARCHITECTURE AND",
+  "SYSTEM DESIGN.",
+  "",
+  "TIP: THE BEST ENGINEERS ARE",
+  "ALWAYS IN LEARNING MODE.",
 ];

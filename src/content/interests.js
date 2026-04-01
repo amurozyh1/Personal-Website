@@ -2,6 +2,9 @@ export const interestRows = [
   { icon: "🎵", label: "MUSIC" },
   { icon: "🏀", label: "BASKETBALL" },
   { icon: "🏊", label: "SWIMMING" },
+  { icon: "💡", label: "HACKATHONS" },
+  { icon: "📖", label: "READING" },
+  { icon: "✈️", label: "TRAVELLING" },
   { icon: "🎮", label: "VALORANT" },
 ];
 

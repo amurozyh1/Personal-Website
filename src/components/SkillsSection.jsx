@@ -11,7 +11,7 @@ export function SkillsSection() {
       <div className="skills-panel" role="group" aria-label="Skill panel">
         <div className="skills-panel-left" aria-label="Skills list">
           {skillGroups.map((g) => (
-            <SkillGroup key={g.title} title={g.title} rows={g.rows} />
+            <SkillGroup key={g.title} title={g.title} rows={g.rows} cols={g.title === "BACKEND" ? 2 : 1} />
           ))}
         </div>
         <div className="skills-panel-divider" aria-hidden="true">

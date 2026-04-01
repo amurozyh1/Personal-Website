@@ -29,13 +29,14 @@ export const projects = [
     url: "https://aidsbridge-frontend.onrender.com",
   },
   {
-    rank: "B",
-    sign: "B◆ CI/CD FORGE",
-    name: "CI/CD FORGE",
-    desc: "Continuous delivery practice: build, test, and ship. Automations for repeatable deployments.",
-    tags: ["CI/CD", "CLOUD"],
-    icon: "🔁",
-    imgBg: "#2a1a3a",
+    rank: "A",
+    sign: "A◆ AMAZON UI/UX",
+    name: "AMAZON EXPANSION — UI/UX DESIGN",
+    desc: "A UI/UX design concept exploring new business opportunities for Amazon. Crafted a high-fidelity interactive prototype in Figma — covering user flows, component systems, and a polished visual language that extends Amazon's design ecosystem.",
+    tags: ["FIGMA", "UI/UX", "PROTOTYPING", "DESIGN SYSTEM"],
+    icon: "🎨",
+    imgBg: "#2a1a0a",
+    url: "https://www.figma.com/proto/gbbDH12qa9fmxM5JqZQemL/Yinhao-Zhao_Spring24?page-id=1285%3A862&type=design&node-id=1467-1190&viewport=1616%2C2016%2C0.77&t=WfXKwgEIKAcJsXwl-1&scaling=min-zoom&starting-point-node-id=1505%3A4949",
   },
 ];
 
